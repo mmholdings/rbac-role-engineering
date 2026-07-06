@@ -1,0 +1,223 @@
+{
+  "metrics": {
+    "threshold": 0.6,
+    "users": 250,
+    "candidate_roles": 55,
+    "direct_assignments_today": 2433,
+    "birthright_grants_absorbed_into_roles": 1757,
+    "residual_direct_after_roles": 676,
+    "assignments_after_role_model": 926,
+    "reduction_pct": 61.9,
+    "high_risk_outlier_grants": 26
+  },
+  "high_risk_outlier_grants": [
+    {
+      "employee_id": "E1016",
+      "upn": "grobinson@bayline.example",
+      "department": "Operations",
+      "job_title": "Logistics Coordinator",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1019",
+      "upn": "bmitchell@bayline.example",
+      "department": "Operations",
+      "job_title": "Logistics Coordinator",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1023",
+      "upn": "vruiz@bayline.example",
+      "department": "Operations",
+      "job_title": "Logistics Coordinator",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1032",
+      "upn": "srogers@bayline.example",
+      "department": "Operations",
+      "job_title": "Dispatcher",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1068",
+      "upn": "areyes@bayline.example",
+      "department": "Engineering",
+      "job_title": "Staff Software Engineer",
+      "entitlement": "ENTRA_USER_ADMIN",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1077",
+      "upn": "kharris@bayline.example",
+      "department": "Engineering",
+      "job_title": "Senior Software Engineer",
+      "entitlement": "SNOW_CHANGE_APPROVER",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1077",
+      "upn": "kharris@bayline.example",
+      "department": "Engineering",
+      "job_title": "Senior Software Engineer",
+      "entitlement": "GITHUB_PROD_DEPLOY",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1093",
+      "upn": "wyoung@bayline.example",
+      "department": "Engineering",
+      "job_title": "QA Engineer",
+      "entitlement": "SNOW_CHANGE_APPROVER",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1093",
+      "upn": "wyoung@bayline.example",
+      "department": "Engineering",
+      "job_title": "QA Engineer",
+      "entitlement": "GITHUB_PROD_DEPLOY",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1126",
+      "upn": "mparker@bayline.example",
+      "department": "Sales",
+      "job_title": "Sales Development Representative",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1148",
+      "upn": "lturner@bayline.example",
+      "department": "Customer Support",
+      "job_title": "Support Specialist",
+      "entitlement": "SG-HR",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1164",
+      "upn": "smartin@bayline.example",
+      "department": "Customer Support",
+      "job_title": "Support Specialist",
+      "entitlement": "SG-HR",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1177",
+      "upn": "dreed@bayline.example",
+      "department": "Finance",
+      "job_title": "Accounts Payable Specialist",
+      "entitlement": "SG-HR",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1177",
+      "upn": "dreed@bayline.example",
+      "department": "Finance",
+      "job_title": "Accounts Payable Specialist",
+      "entitlement": "NETSUITE_AP_APPROVER",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1177",
+      "upn": "dreed@bayline.example",
+      "department": "Finance",
+      "job_title": "Accounts Payable Specialist",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1183",
+      "upn": "rmyers@bayline.example",
+      "department": "Finance",
+      "job_title": "Financial Analyst",
+      "entitlement": "NETSUITE_GL_POST",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1183",
+      "upn": "rmyers@bayline.example",
+      "department": "Finance",
+      "job_title": "Financial Analyst",
+      "entitlement": "NETSUITE_GL_APPROVE",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1186",
+      "upn": "esanchez@bayline.example",
+      "department": "Finance",
+      "job_title": "Financial Analyst",
+      "entitlement": "NETSUITE_AP_CLERK",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1186",
+      "upn": "esanchez@bayline.example",
+      "department": "Finance",
+      "job_title": "Financial Analyst",
+      "entitlement": "NETSUITE_AP_APPROVER",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1203",
+      "upn": "rward@bayline.example",
+      "department": "Information Technology",
+      "job_title": "IAM Analyst",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1204",
+      "upn": "cmorris@bayline.example",
+      "department": "Information Technology",
+      "job_title": "Help Desk Technician",
+      "entitlement": "IGA_CERT_ADMIN",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1204",
+      "upn": "cmorris@bayline.example",
+      "department": "Information Technology",
+      "job_title": "Help Desk Technician",
+      "entitlement": "ENTRA_USER_ADMIN",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1207",
+      "upn": "elong@bayline.example",
+      "department": "Information Technology",
+      "job_title": "Help Desk Technician",
+      "entitlement": "SG-HR",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1234",
+      "upn": "cmiller@bayline.example",
+      "department": "Marketing",
+      "job_title": "Marketing Coordinator",
+      "entitlement": "SG-MFA-Excluded",
+      "risk": "critical"
+    },
+    {
+      "employee_id": "E1238",
+      "upn": "dedwards@bayline.example",
+      "department": "Human Resources",
+      "job_title": "HR Business Partner",
+      "entitlement": "ADP_PAYROLL_APPROVE",
+      "risk": "high"
+    },
+    {
+      "employee_id": "E1239",
+      "upn": "sreed2@bayline.example",
+      "department": "Human Resources",
+      "job_title": "Talent Acquisition Specialist",
+      "entitlement": "ENTRA_USER_ADMIN",
+      "risk": "critical"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Captured 2026-07-06T05:04:50Z - role mining + SoD + SQL analytics (SQLite, no external services)
+$ python3 src/load_to_sqlite.py
+built iam.db: users=250 entitlements=49 assignments=2433
+
+$ python3 src/role_mining.py
+roles=55 | direct_today=2433 | after_roles=926 | reduction=61.9% | high_risk_outliers=26
+
+$ python3 src/sod_analysis.py
+SoD rules=5 | violations=14 | violators=14
+
+# SoD violations expressed in pure SQL (self-join on toxic-pair tags):
+$ sqlite3 out/iam.db < sql/03_sod_violations.sql   (via python sqlite3)
+rule | upn | department | job_title | holds_left | holds_right
+SoD-1 AP vendor fraud | dreed@bayline.example | Finance | Accounts Payable Specialist | NETSUITE_AP_CLERK | NETSUITE_AP_APPROVER
+SoD-1 AP vendor fraud | esanchez@bayline.example | Finance | Financial Analyst | NETSUITE_AP_CLERK | NETSUITE_AP_APPROVER
+SoD-2 Journal concealment | rmyers@bayline.example | Finance | Financial Analyst | NETSUITE_GL_POST | NETSUITE_GL_APPROVE
+SoD-3 Payroll manipulation | akelly@bayline.example | Finance | Payroll Manager | ADP_PAYROLL_EDIT | ADP_PAYROLL_APPROVE
+SoD-3 Payroll manipulation | dedwards@bayline.example | Human Resources | HR Business Partner | ADP_PAYROLL_EDIT | ADP_PAYROLL_APPROVE
+SoD-4 Self-certification | cmorris@bayline.example | Information Technology | Help Desk Technician | ENTRA_USER_ADMIN | IGA_CERT_ADMIN
+SoD-4 Self-certification | msanders@bayline.example | Information Technology | IAM Analyst | ENTRA_USER_ADMIN | IGA_CERT_ADMIN
+SoD-4 Self-certification | rward@bayline.example | Information Technology | IAM Analyst | ENTRA_USER_ADMIN | IGA_CERT_ADMIN
+SoD-5 Change control bypass | brivera@bayline.example | Engineering | Engineering Manager | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+SoD-5 Change control bypass | dgonzalez2@bayline.example | Engineering | Engineering Manager | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+SoD-5 Change control bypass | emiller@bayline.example | Engineering | Engineering Manager | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+SoD-5 Change control bypass | kharris@bayline.example | Engineering | Senior Software Engineer | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+SoD-5 Change control bypass | sharris@bayline.example | Engineering | Engineering Manager | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+SoD-5 Change control bypass | wyoung@bayline.example | Engineering | QA Engineer | GITHUB_PROD_DEPLOY | SNOW_CHANGE_APPROVER
+(14 violations)

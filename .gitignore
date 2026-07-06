@@ -1,0 +1,13 @@
+# Regenerated analysis artifacts (rebuild with src/*.py)
+out/
+!out/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

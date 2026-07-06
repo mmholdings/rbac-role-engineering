@@ -1,0 +1,50 @@
+entitlement_id,entitlement_name,source_app,entitlement_type,risk_level,sod_tag,description
+ENT-001,SG-AllStaff,Entra ID,group,low,,Birthright group for all active staff
+ENT-002,SG-VPN-Users,Entra ID,group,medium,,Remote network access via VPN
+ENT-003,SG-Finance,Entra ID,group,medium,,Finance department base access
+ENT-004,SG-Finance-AP,Entra ID,group,high,,Accounts payable file shares and AP app access
+ENT-005,SG-Finance-GL,Entra ID,group,high,,General ledger file shares
+ENT-006,SG-Payroll,Entra ID,group,high,,Payroll data access
+ENT-007,SG-HR,Entra ID,group,high,,"HR department base access, PII exposure"
+ENT-008,SG-IT,Entra ID,group,medium,,IT department base access
+ENT-009,SG-IT-Helpdesk,Entra ID,group,medium,,Helpdesk tooling access
+ENT-010,SG-Engineering,Entra ID,group,low,,Engineering department base access
+ENT-011,SG-Sales,Entra ID,group,low,,Sales department base access
+ENT-012,SG-Marketing,Entra ID,group,low,,Marketing department base access
+ENT-013,SG-Operations,Entra ID,group,low,,Operations department base access
+ENT-014,SG-CustSupport,Entra ID,group,low,,Customer support department base access
+ENT-015,SG-MFA-Excluded,Entra ID,group,critical,,LEGACY: excluded from MFA conditional access policy
+ENT-016,SG-FileShare-Contracts,Entra ID,group,medium,,Contract repository read/write
+LIC-001,M365-E3,Microsoft 365,license,low,,Standard productivity license
+LIC-002,M365-E5,Microsoft 365,license,medium,,Premium license incl. security features
+APP-101,NETSUITE_USER,NetSuite,app_role,low,,ERP read-mostly base role
+APP-102,NETSUITE_AP_CLERK,NetSuite,app_role,high,SOD-AP-CREATE,Create vendors and enter AP invoices
+APP-103,NETSUITE_AP_APPROVER,NetSuite,app_role,high,SOD-AP-APPROVE,Approve vendor payments
+APP-104,NETSUITE_GL_POST,NetSuite,app_role,high,SOD-GL-POST,Post journal entries
+APP-105,NETSUITE_GL_APPROVE,NetSuite,app_role,high,SOD-GL-APPROVE,Approve journal entries
+APP-106,NETSUITE_ADMIN,NetSuite,app_role,critical,,Full ERP administration
+APP-111,ADP_PAYROLL_EDIT,ADP,app_role,high,SOD-PAY-EDIT,Edit payroll records
+APP-112,ADP_PAYROLL_APPROVE,ADP,app_role,high,SOD-PAY-APPROVE,Approve payroll runs
+APP-113,ADP_HR_VIEW,ADP,app_role,medium,,View employee records
+APP-121,SFDC_USER,Salesforce,app_role,low,,CRM standard user
+APP-122,SFDC_ADMIN,Salesforce,app_role,critical,,CRM administrator
+APP-131,JIRA_USER,Jira,app_role,low,,Issue tracking user
+APP-132,JIRA_ADMIN,Jira,app_role,high,,Jira administration
+APP-133,GITHUB_DEV,GitHub,app_role,medium,,Repository write access
+APP-134,GITHUB_PROD_DEPLOY,GitHub,app_role,critical,SOD-DEPLOY,Production deployment rights
+APP-135,SNOW_USER,ServiceNow,app_role,low,,Submit and view tickets
+APP-136,SNOW_CHANGE_APPROVER,ServiceNow,app_role,high,SOD-CHANGE-APPROVE,Approve change requests
+APP-141,WMS_OPERATOR,WarehouseMS,app_role,low,,Warehouse management operator
+APP-142,WMS_SUPERVISOR,WarehouseMS,app_role,medium,,Warehouse management supervisor
+APP-143,TMS_DISPATCH,TransportMS,app_role,low,,Dispatch board access
+APP-144,TMS_RATES_EDIT,TransportMS,app_role,high,,Edit customer freight rates
+APP-151,TABLEAU_VIEWER,Tableau,app_role,low,,Dashboard viewer
+APP-152,TABLEAU_CREATOR,Tableau,app_role,medium,,Dashboard author
+APP-153,DOCUSIGN_SENDER,DocuSign,app_role,medium,,Send envelopes for signature
+APP-154,CONCUR_EXPENSE_APPROVER,Concur,app_role,medium,,Approve expense reports
+ADM-001,ENTRA_GLOBAL_ADMIN,Entra ID,admin_role,critical,,Tenant-wide administration
+ADM-002,ENTRA_USER_ADMIN,Entra ID,admin_role,critical,SOD-PROVISION,"Create users, reset passwords, manage groups"
+ADM-003,ENTRA_SECURITY_READER,Entra ID,admin_role,medium,,Read security reports and configs
+ADM-004,OKTA_HELPDESK_ADMIN,Okta,admin_role,high,,Reset MFA and passwords in Okta
+ADM-005,OKTA_SUPER_ADMIN,Okta,admin_role,critical,,Full Okta org administration
+ADM-006,IGA_CERT_ADMIN,IGA Platform,admin_role,critical,SOD-CERTIFY,Administer access review campaigns
